@@ -4,6 +4,7 @@ import { useBag } from '../hooks/bag-context'
 import { useLanguage } from '../i18n/language-context'
 import { useChristmas } from '../hooks/christmas-context'
 import { BagIcon, CloseIcon, MenuIcon, SearchIcon, StarMark, TreeIcon } from './icons'
+import { novaLogo } from '../assets/nova-logo'
 
 export function AnnouncementBar() {
   const { t } = useLanguage()
@@ -11,6 +12,11 @@ export function AnnouncementBar() {
   return (
     <div className="announcement">
       <p>
+        <span className="nova-lockup" role="img" aria-label={t.common.byNova} title={t.common.byNova}>
+          <img src={novaLogo} alt="" width={22} height={22} />
+          <span className="nova-wordmark" dir="ltr">NOVA</span>
+        </span>
+        <span aria-hidden="true">·</span>
         <StarMark size={11} /> {t.announcement.roast} <span aria-hidden="true">·</span>{' '}
         {t.announcement.shipping} <span aria-hidden="true">·</span>{' '}
         {christmas ? t.announcement.christmas : t.announcement.demo}

@@ -20,6 +20,29 @@
   color: var(--gold);
 }
 
+/* Nova ownership lockup in the announcement bar */
+.nova-lockup {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.nova-lockup img {
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  border: 1px solid rgba(201, 161, 90, 0.65);
+  object-fit: cover;
+}
+
+.nova-wordmark {
+  font-family: var(--font-display);
+  font-weight: 700;
+  font-size: 0.86rem;
+  letter-spacing: 0.34em;
+  color: var(--gold);
+}
+
 .site-header {
   position: sticky;
   top: 0;
