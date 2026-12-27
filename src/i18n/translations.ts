@@ -26,7 +26,7 @@ const en = {
   },
   announcement: {
     roast: 'Fresh roast every Thursday',
-    shipping: 'Free shipping over €40',
+    shipping: 'Free shipping over 2,000,000 Toman',
     demo: 'Portfolio demonstration',
     christmas: 'Christmas mode is on — the shop is decorated',
   },
@@ -259,7 +259,7 @@ const fa: Dictionary = {
   },
   announcement: {
     roast: 'هر پنجشنبه، رُست تازه',
-    shipping: 'ارسال رایگان برای سفارش‌های بالای ۴۰ یورو',
+    shipping: 'ارسال رایگان برای سفارش‌های بالای ۲٬۰۰۰٬۰۰۰ تومان',
     demo: 'نمایش نمونه‌کار',
     christmas: 'حالت کریسمس روشن است؛ مغازه را تزئین کرده‌ایم',
   },

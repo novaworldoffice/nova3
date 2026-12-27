@@ -128,9 +128,9 @@ export function BagDrawer() {
                 <strong>{formatPrice(subtotal)}</strong>
               </p>
               <p className="bag-shipping">
-                {subtotal >= 40
+                {subtotal >= 2_000_000
                   ? t.bag.freeShipping
-                  : fill(t.bag.awayFromFree, { amount: formatPrice(40 - subtotal) })}
+                  : fill(t.bag.awayFromFree, { amount: formatPrice(2_000_000 - subtotal) })}
               </p>
               <button type="button" className="btn btn-primary btn-block" disabled aria-describedby="bag-demo-note">
                 {t.bag.checkout}

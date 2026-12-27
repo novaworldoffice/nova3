@@ -35,7 +35,7 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
   const setLang = useCallback((next: Lang) => setLangState(next), [])
 
   const value = useMemo<LanguageContextValue>(() => {
-    const locale = lang === 'fa' ? 'fa-IR' : 'en-IE'
+    const locale = lang === 'fa' ? 'fa-IR' : 'en-US'
     return {
       lang,
       dir,
@@ -48,11 +48,9 @@ export function LanguageProvider({ children }: { children: ReactNode }) {
       formatNumber: (n, options) =>
         new Intl.NumberFormat(locale, { useGrouping: false, ...options }).format(n),
       formatPrice: (n) =>
-        new Intl.NumberFormat(locale, {
-          style: 'currency',
-          currency: 'EUR',
-          maximumFractionDigits: 0,
-        }).format(n),
+        lang === 'fa'
+          ? `${new Intl.NumberFormat('fa-IR').format(n)} تومان`
+          : `${new Intl.NumberFormat('en-US').format(n)} Toman`,
     }
   }, [lang, dir, setLang])
 

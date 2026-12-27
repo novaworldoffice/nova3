@@ -10,7 +10,7 @@ export type LanguageContextValue = {
   fill: (template: string, values: Record<string, string | number>) => string
   /** Locale-aware number (Persian digits in fa). */
   formatNumber: (value: number, options?: Intl.NumberFormatOptions) => string
-  /** Locale-aware EUR price, e.g. €18 / €۱۸. */
+  /** Locale-aware Toman price, e.g. 900,000 Toman / ۹۰۰٬۰۰۰ تومان. */
   formatPrice: (value: number) => string
 }
 

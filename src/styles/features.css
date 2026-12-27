@@ -890,7 +890,7 @@ html[lang='fa'] .footer-email {
   }
 }
 
-/* Price line as flex so RTL ordering stays correct (€۱۸ / ۲۵۰ گرم). */
+/* Price line as flex so RTL ordering stays correct (۹۰۰٬۰۰۰ تومان / ۲۵۰ گرم). */
 .product-price {
   display: inline-flex;
   align-items: baseline;
