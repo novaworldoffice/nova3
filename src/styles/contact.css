@@ -1,0 +1,251 @@
+/* Header room for the extra Contact link (Persian labels are longer). */
+.main-nav {
+  gap: 26px;
+}
+
+.main-nav a,
+.bag-button {
+  white-space: nowrap;
+}
+
+@media (max-width: 1380px) {
+  .header-christmas .christmas-toggle-label {
+    display: none;
+  }
+
+  .main-nav {
+    gap: 20px;
+  }
+}
+
+/* ——— Contact ——— */
+.contact {
+  background: var(--beige);
+}
+
+.contact-inner {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: clamp(72px, 9vw, 120px) 32px;
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  gap: clamp(36px, 5vw, 72px);
+  align-items: start;
+}
+
+.contact-copy .section-lede {
+  margin-top: 20px;
+  max-width: 46ch;
+}
+
+.contact-email-card {
+  margin-top: 36px;
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-top: 3px solid var(--caramel);
+  border-radius: var(--radius-card);
+  padding: 26px 28px;
+  box-shadow: var(--shadow-soft);
+  max-width: 480px;
+}
+
+.contact-email-label {
+  font-size: 0.78rem;
+  font-weight: 700;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--caramel-dark);
+}
+
+.contact-email {
+  display: inline-block;
+  margin-top: 8px;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 2.4vw, 1.5rem);
+  font-weight: 600;
+  color: var(--espresso);
+  text-decoration: none;
+  border-bottom: 2px solid var(--sand);
+  padding-bottom: 2px;
+  overflow-wrap: anywhere;
+  transition: color 0.2s ease, border-color 0.2s ease;
+}
+
+.contact-email:hover {
+  color: var(--caramel-dark);
+  border-color: var(--caramel);
+}
+
+.contact-email-note {
+  margin-top: 12px;
+  color: var(--muted);
+  font-size: 0.95rem;
+}
+
+.contact-gmail {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 16px;
+  font-weight: 700;
+  color: var(--caramel-dark);
+  text-decoration: none;
+}
+
+.contact-gmail svg {
+  transition: transform 0.2s ease;
+}
+
+.contact-gmail:hover svg {
+  transform: translateX(3px);
+}
+
+html[dir='rtl'] .contact-gmail svg {
+  transform: scaleX(-1);
+}
+
+html[dir='rtl'] .contact-gmail:hover svg {
+  transform: scaleX(-1) translateX(3px);
+}
+
+.contact-visit {
+  margin-top: 24px;
+  color: var(--coffee);
+  font-size: 0.95rem;
+}
+
+.contact-panel {
+  background: var(--ivory);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  box-shadow: var(--shadow-soft);
+  padding: clamp(28px, 4vw, 44px);
+}
+
+.contact-form {
+  display: grid;
+  gap: 18px;
+}
+
+.contact-row {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.contact-field {
+  display: grid;
+  gap: 7px;
+  align-content: start;
+}
+
+.contact-field label {
+  font-weight: 700;
+  font-size: 0.92rem;
+  color: var(--coffee);
+}
+
+.contact-field input,
+.contact-field select,
+.contact-field textarea {
+  width: 100%;
+  min-height: 52px;
+  padding: 13px 18px;
+  border-radius: 16px;
+  border: 1px solid rgba(92, 68, 51, 0.35);
+  background: var(--cream);
+  color: var(--espresso);
+  font-family: inherit;
+  font-size: 1rem;
+  line-height: 1.5;
+}
+
+.contact-field textarea {
+  min-height: 132px;
+  resize: vertical;
+}
+
+.contact-field input::placeholder,
+.contact-field textarea::placeholder {
+  color: var(--muted);
+}
+
+.contact-field input[aria-invalid='true'],
+.contact-field textarea[aria-invalid='true'] {
+  border-color: #9c3d2e;
+}
+
+.contact-error {
+  color: #9c3d2e;
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.contact-submit {
+  justify-self: start;
+  min-height: 52px;
+}
+
+.contact-fineprint {
+  color: var(--muted);
+  font-size: 0.86rem;
+}
+
+.contact-notice {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  background: var(--cream);
+  border: 1px solid var(--sand);
+  border-radius: 16px;
+  padding: 14px 18px;
+  font-weight: 600;
+  color: var(--caramel-dark);
+}
+
+.contact-notice svg {
+  flex: none;
+  margin-top: 3px;
+}
+
+.contact-notice a {
+  color: var(--espresso);
+}
+
+/* Persian joining script must never be letter-spaced. */
+html[lang='fa'] .contact-email-label {
+  letter-spacing: 0;
+  text-transform: none;
+  font-size: 0.9rem;
+}
+
+/* Christmas: a quiet green edge, nothing more (no settled snow). */
+html[data-christmas='on'] .contact-email-card {
+  border-top-color: #2e4a38;
+}
+
+@media (max-width: 900px) {
+  .contact-inner {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-email-card {
+    max-width: none;
+  }
+}
+
+@media (max-width: 640px) {
+  .contact-inner {
+    padding-left: 20px;
+    padding-right: 20px;
+  }
+
+  .contact-row {
+    grid-template-columns: minmax(0, 1fr);
+  }
+
+  .contact-submit {
+    width: 100%;
+    justify-content: center;
+  }
+}

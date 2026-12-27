@@ -1,0 +1,182 @@
+/* ————————————————————————————————————————————————————————————————
+   Visual enhancements: interactive hero and the spilled
+   coffee-bean jar still life. (Snowfall lives in features.css;
+   there is deliberately no snow resting on any element.)
+   ———————————————————————————————————————————————————————————————— */
+
+/* ——— Hero: subtle mouse parallax / 3D tilt ———
+   Transform-only, so the layout never moves. JS sets the custom
+   properties on .hero-media; at rest they are all zero. */
+.hero-media {
+  --tilt-x: 0deg;
+  --tilt-y: 0deg;
+  --shift-x: 0px;
+  --shift-y: 0px;
+  --glare-x: 50%;
+  --glare-y: 50%;
+  perspective: 1200px;
+}
+
+.hero-photo {
+  transform: translate3d(var(--shift-x), var(--shift-y), 0)
+    rotateX(var(--tilt-x)) rotateY(var(--tilt-y));
+  transition: transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1);
+  will-change: transform;
+}
+
+/* While the cursor is moving, follow a little more closely;
+   on leave, the slower transition above glides it back home. */
+.hero-media.is-tilting .hero-photo {
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+/* A soft warm sheen that follows the cursor across the photo. */
+.hero-photo::after {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: 260px 260px var(--radius-card) var(--radius-card);
+  background: radial-gradient(
+    420px circle at var(--glare-x) var(--glare-y),
+    rgba(255, 248, 230, 0.26),
+    transparent 55%
+  );
+  opacity: 0;
+  transition: opacity 0.45s ease;
+  pointer-events: none;
+  z-index: 1;
+}
+
+.hero-media.is-tilting .hero-photo::after {
+  opacity: 1;
+}
+
+.hero-photo-label {
+  z-index: 2;
+}
+
+/* The small photo and the card drift at different rates for depth. */
+.hero-photo-small {
+  z-index: 2;
+  transform: translate3d(
+      calc(var(--shift-x) * -0.55),
+      calc(var(--shift-y) * -0.55),
+      0
+    )
+    rotate(-3deg);
+  transition: transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.hero-card {
+  z-index: 3;
+  transform: translate3d(
+    calc(var(--shift-x) * 0.45),
+    calc(var(--shift-y) * 0.45),
+    0
+  );
+  transition: transform 0.65s cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+.hero-media.is-tilting .hero-photo-small,
+.hero-media.is-tilting .hero-card {
+  transition-duration: 0.18s;
+  transition-timing-function: ease-out;
+}
+
+/* Touch devices and reduced motion: calm, static composition. */
+@media (hover: none), (prefers-reduced-motion: reduce) {
+  .hero-photo,
+  .hero-card {
+    transform: none;
+    transition: none;
+  }
+
+  .hero-photo-small {
+    transform: rotate(-3deg);
+    transition: none;
+  }
+
+  .hero-photo::after {
+    display: none;
+  }
+}
+
+/* ——— Spilled coffee-bean jar (story section still life) ——— */
+.spilled-jar {
+  margin: 26px 0 0;
+  margin-inline-start: auto;
+  width: min(396px, 94%);
+  pointer-events: none;
+}
+
+.spilled-jar svg {
+  display: block;
+  width: 100%;
+  height: auto;
+  overflow: visible;
+}
+
+/* The composition stays calm: only a slow glint on the glass and
+   two beans settling almost imperceptibly. */
+.jar-glint {
+  animation: jar-glint 7s ease-in-out infinite;
+}
+
+@keyframes jar-glint {
+  0%,
+  100% {
+    opacity: 0.32;
+  }
+  50% {
+    opacity: 0.55;
+  }
+}
+
+.bean-bob {
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.bean-bob-a {
+  animation: bean-settle 6s ease-in-out infinite;
+}
+
+.bean-bob-b {
+  animation: bean-settle 7.5s ease-in-out -3s infinite;
+}
+
+@keyframes bean-settle {
+  0%,
+  100% {
+    transform: translateY(0) rotate(0deg);
+  }
+  50% {
+    transform: translateY(-2px) rotate(2deg);
+  }
+}
+
+/* Holly sprig inside the jar scene: Christmas mode only. */
+.jar-holly {
+  opacity: 0;
+  transition: opacity 0.6s ease;
+}
+
+html[data-christmas='on'] .jar-holly {
+  opacity: 1;
+}
+
+@media (max-width: 900px) {
+  .spilled-jar {
+    margin-inline: auto;
+    width: min(308px, 92%);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .jar-glint,
+  .bean-bob-a,
+  .bean-bob-b {
+    animation: none;
+  }
+}
