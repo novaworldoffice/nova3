@@ -9,13 +9,12 @@ export type Localized<T> = Record<Lang, T>
  */
 const en = {
   meta: {
-    title: 'ROAST & ROOT — Specialty Coffee, Roasted Gently',
+    title: 'NOVA — Specialty Coffee, Roasted Gently',
   },
   common: {
     skipToCollection: 'Skip to collection',
     per250g: '/ 250 g',
-    brandHome: 'ROAST & ROOT — home',
-    byNova: 'A NOVA project',
+    brandHome: 'NOVA — home',
     primaryNav: 'Primary',
     mobileNav: 'Mobile',
     openMenu: 'Open menu',
@@ -51,7 +50,7 @@ const en = {
     eyebrow: 'Specialty coffee · Roasted in small batches',
     titleStart: 'Find your perfect cup',
     titleEm: 'of coffee.',
-    lede: 'We trace every bean back to its root, roast it gently to bring out its natural sweetness, and leave the last, best part to you — the quiet ritual of brewing it well.',
+    lede: 'We trace every bean back to its origin, roast it gently to bring out its natural sweetness, and leave the last, best part to you — the quiet ritual of brewing it well.',
     ctaCollection: 'Explore the collection',
     ctaStory: 'Our story',
     stats: [
@@ -66,7 +65,7 @@ const en = {
     cardNotes: 'Jasmine · Peach · Honey — floral & bright, best as pour over.',
     cardLink: 'Taste it',
   },
-  marquee: ['Root', 'Roast', 'Ritual', 'Single origin', 'Small batch', 'Slow mornings'],
+  marquee: ['Origin', 'Craft', 'Ritual', 'Single origin', 'Small batch', 'Slow mornings'],
   categories: {
     all: 'All',
     blends: 'Blends',
@@ -134,21 +133,21 @@ const en = {
     titleEm: 'a long morning.',
     photoAlt: 'Friends sharing coffee at a wooden table in a sunlit café',
     caption: 'Elias, most mornings, exactly where you would expect.',
-    lead: 'ROAST & ROOT began with a simple question: what if everyday coffee could feel a little more special?',
+    lead: 'NOVA began with a simple question: what if everyday coffee could feel a little more special?',
     paragraphs: [
       'Its founder, Elias, grew up in a quiet town where mornings began with freshly brewed coffee and long conversations around the kitchen table. Nobody rushed. The pot was always on, and there was always a chair for one more person.',
       'Years later, travelling for work, he stumbled into small independent roasteries and fell for the stories behind the beans — the farms, the altitude, the hands. He came home with a second-hand roaster, a notebook full of tasting notes, and a plan: a little neighbourhood shop where good coffee and unhurried mornings belong together.',
-      'The name says it all. Roast is the craft — the gentle, careful work in our small roastery. Root is where every good cup begins: the farm, the soil, and the table you grew up around.',
+      'He called it NOVA, after the star that suddenly brightens in the night sky. That is what he wanted every morning here to feel like: a small new beginning, lit by a good cup of coffee.',
     ],
     chapters: [
       {
         number: '01',
-        title: 'The Root',
+        title: 'The Origin',
         text: 'Every coffee begins as a place — altitude, soil, rain, and the hands that pick only the ripest cherries. We buy from twelve farms we can name, and pay for quality we can taste in the cup.',
       },
       {
         number: '02',
-        title: 'The Roast',
+        title: 'The Craft',
         text: 'We roast gently and in small batches, resting each lot before it ships. The goal is never darkness for its own sake — it is sweetness, clarity, and a cup that tastes like where it grew.',
       },
     ],
@@ -216,7 +215,7 @@ const en = {
     pinterest: 'Pinterest',
     demoLink: '{name} (demonstration link)',
     sundayLetter: 'The Sunday letter',
-    copyright: '© {year} ROAST & ROOT — a portfolio demonstration. Products and prices are fictional.',
+    copyright: '© {year} NOVA — a portfolio demonstration. Products and prices are fictional.',
     backToTop: 'Back to top',
     footerNav: 'Footer',
   },
@@ -243,13 +242,12 @@ export type Dictionary = typeof en
 
 const fa: Dictionary = {
   meta: {
-    title: 'رُست اند روت — قهوه‌ی تخصصی، با آرامش رُست‌شده',
+    title: 'NOVA — قهوه‌ی تخصصی، با آرامش رُست‌شده',
   },
   common: {
     skipToCollection: 'پرش به مجموعه‌ی قهوه‌ها',
     per250g: '/ ۲۵۰ گرم',
-    brandHome: 'رُست اند روت — صفحه‌ی اصلی',
-    byNova: 'پروژه‌ای از NOVA',
+    brandHome: 'NOVA — صفحه‌ی اصلی',
     primaryNav: 'ناوبری اصلی',
     mobileNav: 'ناوبری موبایل',
     openMenu: 'باز کردن منو',
@@ -285,7 +283,7 @@ const fa: Dictionary = {
     eyebrow: 'قهوه‌ی تخصصی · رُست در بچ‌های کوچک',
     titleStart: 'فنجانِ دلخواهت',
     titleEm: 'را پیدا کن.',
-    lede: 'ما ردّ هر دانه را تا ریشه‌اش دنبال می‌کنیم، با ملایمت رُستش می‌دهیم تا شیرینی طبیعی‌اش بیرون بیاید و بهترین بخش کار را به تو می‌سپاریم؛ همان آیین آرام دم‌کردن و نوشیدن.',
+    lede: 'ما ردّ هر دانه را تا خاستگاهش دنبال می‌کنیم، با ملایمت رُستش می‌دهیم تا شیرینی طبیعی‌اش بیرون بیاید و بهترین بخش کار را به تو می‌سپاریم؛ همان آیین آرام دم‌کردن و نوشیدن.',
     ctaCollection: 'دیدن مجموعه‌ی قهوه',
     ctaStory: 'داستان ما',
     stats: [
@@ -300,7 +298,7 @@ const fa: Dictionary = {
     cardNotes: 'یاس · هلو · عسل؛ گلی و شفاف، بهترین انتخاب برای دم‌آوری فیلتری.',
     cardLink: 'امتحانش کن',
   },
-  marquee: ['ریشه', 'رُست', 'آیین', 'تک‌خاستگاه', 'بچ کوچک', 'صبح‌های آرام'],
+  marquee: ['خاستگاه', 'هنر رُست', 'آیین', 'تک‌خاستگاه', 'بچ کوچک', 'صبح‌های آرام'],
   categories: {
     all: 'همه',
     blends: 'ترکیبی',
@@ -368,21 +366,21 @@ const fa: Dictionary = {
     titleEm: 'یک صبحِ طولانی.',
     photoAlt: 'دوستان دور میز چوبی در کافه‌ای آفتاب‌گیر قهوه می‌نوشند',
     caption: 'الیاس، بیشتر صبح‌ها، دقیقاً همان‌جایی که انتظارش را داری.',
-    lead: 'رُست اند روت با یک سؤال ساده شروع شد: اگر قهوه‌ی هر روزه‌مان کمی خاص‌تر شود، چه اتفاقی می‌افتد؟',
+    lead: 'نوا با یک سؤال ساده شروع شد: اگر قهوه‌ی هر روزه‌مان کمی خاص‌تر شود، چه اتفاقی می‌افتد؟',
     paragraphs: [
       'بنیان‌گذارش، الیاس، در شهری آرام بزرگ شد؛ جایی که صبح‌ها با بوی قهوه‌ی تازه‌دم و گفت‌وگوهای طولانی دور میز آشپزخانه آغاز می‌شد. هیچ‌کس عجله‌ای نداشت. قوری همیشه روی اجاق بود و همیشه برای یک نفر دیگر هم صندلی پیدا می‌شد.',
       'سال‌ها بعد، در سفرهای کاری، گذرش به رُستری‌های کوچک و مستقل افتاد و عاشق داستان پشت دانه‌ها شد؛ مزرعه‌ها، ارتفاع کوهستان و دست‌هایی که گیلاس‌های رسیده را می‌چیدند. با یک دستگاه رُست دست‌دوم، دفتری پر از یادداشت‌های چشایی و یک نقشه به خانه برگشت: مغازه‌ای کوچک در محله، جایی که قهوه‌ی خوب و صبح‌های بی‌عجله کنار هم معنا پیدا کنند.',
-      'نام مغازه همه‌چیز را می‌گوید. «رُست» یعنی هنر و دقتی که در رُستری کوچکمان به کار می‌بریم و «روت» یعنی ریشه؛ همان‌جایی که هر فنجان خوب از آن آغاز می‌شود: مزرعه، خاک و میزی که دورش بزرگ شده‌ای.',
+      'اسمش را گذاشت «نوا»؛ به یاد ستاره‌ای که ناگهان در آسمان شب پرنورتر می‌شود. دوست داشت هر صبح اینجا همین حس را داشته باشد: شروعی تازه و کوچک، با روشنایی یک فنجان قهوه‌ی خوب.',
     ],
     chapters: [
       {
         number: '۰۱',
-        title: 'ریشه',
+        title: 'خاستگاه',
         text: 'هر قهوه از یک مکان آغاز می‌شود؛ ارتفاع، خاک، باران و دست‌هایی که فقط رسیده‌ترین گیلاس‌ها را می‌چینند. ما از دوازده مزرعه‌ای خرید می‌کنیم که نامشان را می‌دانیم و برای کیفیتی پول می‌دهیم که در فنجان چشیده می‌شود.',
       },
       {
         number: '۰۲',
-        title: 'رُست',
+        title: 'هنر رُست',
         text: 'در رُستری کوچکمان با ملایمت و در بچ‌های کم رُست می‌دهیم و پیش از ارسال، به هر محموله فرصت استراحت می‌دهیم. هدف، تاریکی برای خودش نیست؛ شیرینی و شفافیت است و فنجانی که طعم زادگاهش را بدهد.',
       },
     ],
@@ -450,7 +448,7 @@ const fa: Dictionary = {
     pinterest: 'پینترست',
     demoLink: '{name} (پیوند نمایشی)',
     sundayLetter: 'نامه‌ی یکشنبه',
-    copyright: '© {year} رُست اند روت — یک نمایش نمونه‌کار. محصول‌ها و قیمت‌ها خیالی‌اند.',
+    copyright: '© {year} NOVA — یک نمایش نمونه‌کار. محصول‌ها و قیمت‌ها خیالی‌اند.',
     backToTop: 'بازگشت به بالا',
     footerNav: 'پانویس',
   },

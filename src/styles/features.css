@@ -669,7 +669,7 @@ html[data-christmas='on'] .announcement {
   background: #2e4a38;
 }
 
-html[data-christmas='on'] .brand-mark {
+html[data-christmas='on'] .brand-logo {
   box-shadow: 0 0 0 2px var(--ivory), 0 0 0 4px #2e4a38;
 }
 
@@ -882,7 +882,13 @@ html[lang='fa'] .footer-email {
 
 @media (max-width: 400px) {
   .brand-name {
-    display: none;
+    font-size: 1rem;
+    letter-spacing: 0.22em;
+  }
+
+  .brand-logo {
+    width: 34px;
+    height: 34px;
   }
 
   .search-result-meta {

@@ -1,6 +1,7 @@
 import { footerLinks } from '../data/content'
 import { useLanguage } from '../i18n/language-context'
-import { ArrowIcon, StarMark } from './icons'
+import { ArrowIcon } from './icons'
+import { novaLogo } from '../assets/nova-logo'
 
 export function Footer() {
   const { t, fill, formatNumber } = useLanguage()
@@ -9,7 +10,8 @@ export function Footer() {
       <div className="footer-inner">
         <div className="footer-brand">
           <p className="footer-logo" dir="ltr">
-            Roast <span className="brand-amp">&amp;</span> Root <StarMark size={13} />
+            <img className="brand-logo" src={novaLogo} alt="" width={40} height={40} />
+            <span className="brand-name">NOVA</span>
           </p>
           <p className="footer-tagline">{t.footer.tagline}</p>
         </div>

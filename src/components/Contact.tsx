@@ -37,7 +37,7 @@ export function Contact() {
       return
     }
     const topicLabel = t.contact.topics[topic]
-    const subject = `[ROAST & ROOT] ${topicLabel} — ${name.trim()}`
+    const subject = `[NOVA] ${topicLabel} — ${name.trim()}`
     const body = [
       `${t.contact.nameLabel}: ${name.trim()}`,
       `${t.contact.emailLabel}: ${email.trim()}`,

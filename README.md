@@ -1,6 +1,6 @@
-# ROAST & ROOT — Specialty Coffee Website
+# NOVA — Specialty Coffee Website
 
-A warm, welcoming single-page website for **ROAST & ROOT**, a fictional premium
+A warm, welcoming single-page website for **NOVA**, a fictional premium
 specialty-coffee brand. This is a **portfolio / design-showcase project**: the
 products, prices, and shopping bag are demonstrations only. There is no real
 checkout, payment, inventory, or email service behind it.
@@ -28,7 +28,7 @@ checkout, payment, inventory, or email service behind it.
   respects reduced-motion settings
 - Working demonstration shopping bag: quantities, remove, subtotal,
   free-shipping hint, empty state, keyboard support (Escape, focus trap)
-- Brand story of founder Elias in chapters (01 The Root · 02 The Roast)
+- Brand story of founder Elias in chapters (01 The Origin · 02 The Craft)
   and a dark
   "03 The Ritual" brew-guide section
 - Newsletter form with inline validation and success message (demo only)

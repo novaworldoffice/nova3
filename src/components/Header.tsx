@@ -12,11 +12,6 @@ export function AnnouncementBar() {
   return (
     <div className="announcement">
       <p>
-        <span className="nova-lockup" role="img" aria-label={t.common.byNova} title={t.common.byNova}>
-          <img src={novaLogo} alt="" width={22} height={22} />
-          <span className="nova-wordmark" dir="ltr">NOVA</span>
-        </span>
-        <span aria-hidden="true">·</span>
         <StarMark size={11} /> {t.announcement.roast} <span aria-hidden="true">·</span>{' '}
         {t.announcement.shipping} <span aria-hidden="true">·</span>{' '}
         {christmas ? t.announcement.christmas : t.announcement.demo}
@@ -106,11 +101,9 @@ export function Header({ onOpenSearch }: { onOpenSearch: () => void }) {
     <header className="site-header">
       <div className="header-inner">
         <a className="brand" href="#top" aria-label={t.common.brandHome}>
-          <span className="brand-mark" aria-hidden="true">
-            R<StarMark size={10} />
-          </span>
+          <img className="brand-logo" src={novaLogo} alt="" width={42} height={42} />
           <span className="brand-name" dir="ltr">
-            Roast <span className="brand-amp">&amp;</span> Root
+            NOVA
           </span>
         </a>
 

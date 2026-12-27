@@ -54,7 +54,7 @@ export function SpilledJar() {
             <stop offset="55%" stopColor="#54331d" />
             <stop offset="100%" stopColor="#35200f" />
           </radialGradient>
-          <linearGradient id="rr-glass-grad" x1="0" y1="0" x2="0" y2="1">
+          <linearGradient id="nova-glass-grad" x1="0" y1="0" x2="0" y2="1">
             <stop offset="0%" stopColor="#ffffff" stopOpacity="0.42" />
             <stop offset="38%" stopColor="#fff6e6" stopOpacity="0.1" />
             <stop offset="78%" stopColor="#e8d3ae" stopOpacity="0.14" />
@@ -106,7 +106,7 @@ export function SpilledJar() {
           {/* Glass body */}
           <path
             d="M80 72 H198 Q214 72 220 88 L226 104 V136 L220 152 Q214 168 198 168 H80 Q58 168 58 146 V94 Q58 72 80 72 Z"
-            fill="url(#rr-glass-grad)"
+            fill="url(#nova-glass-grad)"
             stroke="#7a5c40"
             strokeOpacity="0.45"
             strokeWidth="1.6"
@@ -118,11 +118,11 @@ export function SpilledJar() {
           {/* Brand label */}
           <g transform="rotate(-2 138 120)">
             <rect x="104" y="101" width="68" height="38" rx="7" fill="#fbf3e2" opacity="0.94" stroke="#d9bd97" strokeWidth="1" />
-            <text x="138" y="117" textAnchor="middle" fontFamily="Georgia, serif" fontSize="9.5" letterSpacing="1.6" fill="#33241a">
-              ROAST
+            <text x="138" y="122" textAnchor="middle" fontFamily="Georgia, serif" fontSize="13" fontWeight="700" letterSpacing="3" fill="#33241a">
+              NOVA
             </text>
-            <text x="138" y="130" textAnchor="middle" fontFamily="Georgia, serif" fontSize="9.5" letterSpacing="1.6" fill="#a9743f">
-              &amp; ROOT
+            <text x="139" y="134" textAnchor="middle" fontFamily="Georgia, serif" fontSize="6.5" letterSpacing="2.4" fill="#a9743f">
+              COFFEE
             </text>
           </g>
 
